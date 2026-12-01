@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Outfit:wght@500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;700;800&display=swap');
+
+:root {
+  --brand-navy: #1E3A8A;
+  --brand-blue: #1D4ED8;
+  --brand-sky: #0EA5E9;
+  --brand-amber: #F59E0B;
+  --brand-green: #16A34A;
+  --bg-light: #F8FAFF;
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+  background-color: var(--bg-light);
+  color: #1E293B;
+}
+
+.heading-font {
+  font-family: 'Outfit', sans-serif;
+}
+
+.devanagari-font {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+/* Glass Navigation - Crisp Light */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Graphic Motion: Floating Ambient Pastel Orbs */
+@keyframes floatBlob {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(24px, -18px) scale(1.06);
+  }
+  66% {
+    transform: translate(-18px, 16px) scale(0.96);
+  }
+}
+
+.animate-blob {
+  animation: floatBlob 11s ease-in-out infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2.5s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 5s;
+}
+
+/* Graphic Motion: Gentle Floating Cards & Badges */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.5s ease-in-out infinite;
+}
+
+/* Graphic Motion: Slow Rotating Geometric Sunburst */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 36s linear infinite;
+}
+
+/* Graphic Motion: Animated Gradient Text */
+@keyframes gradientFlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-text {
+  background-size: 200% auto;
+  animation: gradientFlow 6s ease infinite;
+}
+
+/* Graphic Motion: Button Shimmer Sweep */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+}
+
+.btn-shimmer:hover::after {
+  left: 140%;
+}
+
+/* Graphic Motion: Marquee Ribbon */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Graphic Motion: Pulse Ring for WhatsApp & Call FAB */
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 12px rgba(22, 163, 74, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0);
+  }
+}
+
+.whatsapp-pulse {
+  animation: pulseRing 2.4s infinite;
+}
+
+/* Hero Campus Photo Slider with Gentle Ken Burns Motion */
+.hero-slide {
+  transition: opacity 0.85s ease-in-out, transform 6s ease-out;
+}
+
+.slide-active {
+  opacity: 1 !important;
+  transform: scale(1) !important;
+  pointer-events: auto !important;
+}
+
+.slide-hidden {
+  opacity: 0 !important;
+  transform: scale(1.06) !important;
+  pointer-events: none !important;
+}
+
+/* Scroll-Reveal Motion Variants */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.95) translateY(14px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-scale.visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Card Hover Lift */
+.card-hover {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px -10px rgba(30, 58, 138, 0.12);
+}
+
+/* FAQ Smooth Accordion */
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.25s ease;
+  opacity: 0;
+}
+
+.faq-item.open .faq-content {
+  max-height: 260px;
+  opacity: 1;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Modal Fade Animation */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-animate {
+  animation: modalFadeIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Interactive Activity Filter Card Pop-In */
+@keyframes cardPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.activity-card-show {
+  animation: cardPopIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.filter-tab-active {
+  background: linear-gradient(135deg, #1D4ED8, #0EA5E9);
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+  box-shadow: 0 8px 18px -4px rgba(29, 78, 216, 0.3);
+}
+
+/* Hide scrollbar for clean mobile horizontal snap carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Mobile Center Call / WhatsApp FAB */
+.center-fab {
+  transform: translateY(-16px);
+  box-shadow: 0 10px 24px -4px rgba(29, 78, 216, 0.4), 0 4px 8px -2px rgba(14, 165, 233, 0.15);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-blob,
+  .animate-float-gentle,
+  .animate-spin-slow,
+  .animate-gradient-text,
+  .marquee-track,
+  .whatsapp-pulse {
+    animation: none !important;
+  }
+  .reveal,
+  .reveal-scale {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
