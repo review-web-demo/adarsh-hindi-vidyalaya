@@ -1,6 +1,6 @@
 # Hindi Medium Vidyalaya — Official Website Demo
 
-**Motto:** || ज्ञानेन प्रकाशते जगत ||  
+**Tagline:** शिक्षा, संस्कार एवं उज्ज्वल भविष्य  
 **Theme:** Modern Light Theme with Graphic Motion Animations & Mobile-First Design  
 **Developed & Designed by:** PrashalTech
 

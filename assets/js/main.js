@@ -212,7 +212,7 @@ function buildInquiryWhatsAppUrl(data) {
   if (data.prevSchool) lines.push(`• Previous School: ${data.prevSchool}`);
   if (data.msg) lines.push(`• Message: ${data.msg}`);
 
-  return `https://wa.me/918866883591?text=${encodeURIComponent(lines.join('\n'))}`;
+  return `https://wa.me/917874794022?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
 // On-Page Admission Inquiry Form Submit (Confirmation + Optional WhatsApp)
