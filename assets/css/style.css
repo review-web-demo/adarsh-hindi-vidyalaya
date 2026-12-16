@@ -21,10 +21,15 @@ html.lenis, html.lenis body {
   overscroll-behavior: contain;
 }
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 body {
   font-family: 'Plus Jakarta Sans', sans-serif;
   -webkit-tap-highlight-color: transparent;
-  overflow-x: hidden;
   background-color: var(--bg-light);
   color: #1E293B;
 }

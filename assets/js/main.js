@@ -202,7 +202,7 @@ function closeLightbox() {
 // Build formatted WhatsApp URL for Admission Inquiry
 function buildInquiryWhatsAppUrl(data) {
   const lines = [
-    '*Namaste! Admission Inquiry — Adarsh Hindi Vidyalaya*',
+    '*Namaste! Admission Inquiry — Hindi Medium Vidyalaya*',
     `• Student Name: ${data.student}`,
   ];
   if (data.parent) lines.push(`• Parent Name: ${data.parent}`);
