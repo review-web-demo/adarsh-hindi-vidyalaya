@@ -1,4 +1,4 @@
-# Hindi Medium Vidyalaya — Official Website Demo
+# Vidyalaya — Official Website Demo
 
 **Tagline:** शिक्षा, संस्कार एवं उज्ज्वल भविष्य  
 **Theme:** Modern Light Theme with Graphic Motion Animations & Mobile-First Design  
